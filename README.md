@@ -22,20 +22,18 @@
 
 
 
+<br/>
+<br/>
 
 
 
-
-
-<a href="YOUR_GOOGLE_DOCS_URL">
-  <img src="C:\Users\Administrateur\OneDrive\Desktop\Neon_About_My_Personality_Badge.png"
-       alt="About My Personality"
-       width="150">
+<a href="YOUR_GOOGLE_DOCS_URL" target="_blank">
+  <img src="https://github.com/wiss01/Main-Portfolio/blob/main/about-my-personality.png" alt="About My Personality" width="300" />
 </a>
 
 
-
-
+<br/>
+<br/>
 
 
 
