@@ -34,6 +34,6 @@
 
 
 
-- <b>Comfort with Fast Change :</b>
-  - [Read Here](https://docs.google.com/document/d/13dVZt8IfmeyWdhpXJqNXSL8X1kJAkXMql1srcF0JErU/edit?usp=sharing)
+- <b>About my Focus :</b>
+  - [Read Here](https://docs.google.com/document/d/1R0c__1c1Yq7c81rsv-bxiGf1AmD_ILRiLk5PAcme998/edit?usp=sharing)
 
