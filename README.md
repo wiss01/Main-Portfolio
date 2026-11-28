@@ -20,6 +20,23 @@
 - [Certification 1 (original + translated copy)](https://drive.google.com/file/d/1EIlX4I5PB8OZro5TSzHXZ9aTjMl6sdAH/view?usp=sharing)
 - [Certification 2 (original + translated copy)](https://drive.google.com/file/d/18pHivsI2lRB3VosSfiBtKT2UZMOgJCQg/view?usp=sharing)
 
+
+
+
+<section id="my-document">
+  <h2>My Document</h2>
+
+  <iframe
+    src="https://docs.google.com/document/d/e/YOUR_PUBLISHED_ID/pub?embedded=true"
+    title="My Document"
+    width="100%"
+    height="700"
+    style="border: none;">
+  </iframe>
+</section>
+
+
+
 <h2> 🤳 Connect with me:</h2>
 
 <p align="left">
