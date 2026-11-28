@@ -28,7 +28,7 @@
 
 
 <a href="YOUR_GOOGLE_DOCS_URL">
-  <img src="./images/about_my_personality.png"
+  <img src="C:\Users\Administrateur\OneDrive\Desktop\Neon_About_My_Personality_Badge.png"
        alt="About My Personality"
        width="150">
 </a>
