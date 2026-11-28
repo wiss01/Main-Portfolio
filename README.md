@@ -23,17 +23,21 @@
 
 
 
-<section id="my-document">
-  <h2>My Document</h2>
 
-  <iframe
-    src="https://docs.google.com/document/d/e/YOUR_PUBLISHED_ID/pub?embedded=true"
-    title="My Document"
-    width="100%"
-    height="700"
-    style="border: none;">
-  </iframe>
-</section>
+
+
+
+<a href="YOUR_GOOGLE_DOCS_URL">
+  <img src="./images/about_my_personality.png"
+       alt="About My Personality"
+       width="150">
+</a>
+
+
+
+
+
+
 
 
 
