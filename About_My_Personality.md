@@ -17,19 +17,19 @@
  
 
 
-- <b>Comfort with Fast Change :</b>
-  - [Read Here](https://docs.google.com/document/d/13dVZt8IfmeyWdhpXJqNXSL8X1kJAkXMql1srcF0JErU/edit?usp=sharing)
+- <b>About My Mind :</b>
+  - [Read Here](https://docs.google.com/document/d/1pTjocIQ7OL2Wt2ieJTFFuG45WLz25rKiAsf8L98cqqU/edit?usp=sharing)
  
 
 
 
-- <b>Comfort with Fast Change :</b>
-  - [Read Here](https://docs.google.com/document/d/13dVZt8IfmeyWdhpXJqNXSL8X1kJAkXMql1srcF0JErU/edit?usp=sharing)
+- <b>Handling Disagreement with a Colleague or Manager :</b>
+  - [Read Here](https://docs.google.com/document/d/1fVlKh2R_zhkqp6Bo9ZYQbwLhA7W7DrTyDOQNPONL8JY/edit?usp=sharing)
  
 
 
-- <b>Comfort with Fast Change :</b>
-  - [Read Here](https://docs.google.com/document/d/13dVZt8IfmeyWdhpXJqNXSL8X1kJAkXMql1srcF0JErU/edit?usp=sharing)
+- <b>Dealing with Failure or Mistakes :</b>
+  - [Read Here](https://docs.google.com/document/d/1ktfI04Ey8-xc3RzS_uTSXGV-C9UgdsiudGcWpk6CuvA/edit?usp=sharing)
  
 
 
