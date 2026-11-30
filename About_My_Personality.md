@@ -38,8 +38,14 @@
   - [Read Here](https://docs.google.com/document/d/1R0c__1c1Yq7c81rsv-bxiGf1AmD_ILRiLk5PAcme998/edit?usp=sharing)
  
 
+
 - <b>My impact :</b>
   - [Read Here](https://docs.google.com/document/d/1Ngdw1eWZDIUSbVVmbrnpGPBpIQFpGbXf2TbOsWnSU9E/edit?usp=sharing)
+ 
+
+
+- <b>How I interact inside my work Team :</b>
+  - [Read Here](https://docs.google.com/document/d/1CYlgT0ifl4FF7jUGye3Qx2RRmNlXoHpjtEKcp_1ctyg/edit?usp=sharing)
  
 
 
