@@ -8,6 +8,12 @@
 />
 
 
+
+- <b>How to Handle Deadlines :</b>
+  - [Read Here](https://docs.google.com/document/d/1xFpS2ZhQShWWL7c73bMAXZyMEyi2btoL8ZU4o4O3Yi8/edit?usp=sharing)
+
+
+
 - <b>Comfort with Fast Change :</b>
   - [Read Here](https://docs.google.com/document/d/13dVZt8IfmeyWdhpXJqNXSL8X1kJAkXMql1srcF0JErU/edit?usp=sharing)
  
